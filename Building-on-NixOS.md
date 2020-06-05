@@ -1,4 +1,4 @@
-Building on NixOS can be a bit different. This is the `default.nix` that worked for @bryanhonof
+Building on NixOS can be a bit different. Here's an example `shell.nix`:
 ```nix
 with import <nixpkgs> {};
 
