@@ -1,0 +1,15 @@
+River is a fairly minimal compositor/window manager. As such, most people will want to augment their setup with additional "companion" software. The following is a list of such programs which are known to work well with river.
+
+### Status Bars
+
+- [waybar](https://github.com/Alexays/Waybar) - Highly customizable status bar with a builtin `river/tags` module as of `0.9.3`
+- [yambar](https://codeberg.org/dnkl/yambar) - Modular and lightweight status bar with support for river in the master branch.
+
+### Notification Daemons
+
+- [mako](https://github.com/emersion/mako) - A lightweight Wayland notification daemon
+
+### Wallpaper tools
+
+- [swaybg](https://github.com/swaywm/swaybg) - Simple wallpaper tool from the sway project
+- [oguri](https://github.com/vilhalmer/oguri) - Animated wallpaper daemon
