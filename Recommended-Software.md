@@ -13,3 +13,7 @@ River is a fairly minimal compositor/window manager. As such, most people will w
 
 - [swaybg](https://github.com/swaywm/swaybg) - Simple wallpaper tool from the sway project
 - [oguri](https://github.com/vilhalmer/oguri) - Animated wallpaper daemon
+
+### Screen lockers
+
+- [waylock](https://github.com/ifreund/waylock) - Minimal screen locker inspired by [slock](https://tools.suckless.org/slock/) 
