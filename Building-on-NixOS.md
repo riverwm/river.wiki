@@ -12,6 +12,7 @@ stdenv.mkDerivation rec {
     wlroots
     libxkbcommon
     libudev
+    libevdev
     xorg.libX11
     pixman
     libGL
