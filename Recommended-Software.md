@@ -4,6 +4,7 @@ River is a fairly minimal compositor/window manager. As such, most people will w
 
 - [waybar](https://github.com/Alexays/Waybar) - Highly customizable status bar with a builtin `river/tags` module as of `0.9.3`
 - [yambar](https://codeberg.org/dnkl/yambar) - Modular and lightweight status bar with support for river in the master branch.
+- [dackel](https://git.sr.ht/~leon_plickat/dackel) - A status panel for wayland with support for river.
 
 ### Notification Daemons
 
