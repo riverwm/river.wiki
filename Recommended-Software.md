@@ -6,16 +6,22 @@ River is a fairly minimal compositor/window manager. As such, most people will w
 - [yambar](https://codeberg.org/dnkl/yambar) - Modular and lightweight status bar with support for river in the master branch.
 - [dackel](https://git.sr.ht/~leon_plickat/dackel) - A status panel for wayland with support for river.
 
+### Program Launchers
+
+- [fuzzel](https://codeberg.org/dnkl/fuzzel) - Application launcher similar to rofi's `drun` mode.
+- [bemenu](https://github.com/Cloudef/bemenu) - Dynamic menu library and client program inspired by dmenu.
+- [wofi](https://hg.sr.ht/~scoopta/wofi) - GTK based launcher/menu program.
+
 ### Notification Daemons
 
 - [mako](https://github.com/emersion/mako) - A lightweight Wayland notification daemon
 
-### Wallpaper tools
+### Wallpaper Tools
 
 - [swaybg](https://github.com/swaywm/swaybg) - Simple wallpaper tool from the sway project
 - [oguri](https://github.com/vilhalmer/oguri) - Animated wallpaper daemon
 
-### Screen lockers
+### Screen Lockers
 
 - [waylock](https://github.com/ifreund/waylock) - Minimal screen locker inspired by [slock](https://tools.suckless.org/slock/)
 - [swaylock](https://github.com/swaywm/swaylock) - i3lock clone for wayland from the sway project.
