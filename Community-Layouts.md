@@ -2,4 +2,7 @@ This is a list of layout generators made by the community that can be used with 
 
 - [riverbsp](https://github.com/jonbkei/riverbsp) - Replicates the behavior of bspwm
 
-- [rivertab](https://github.com/snakedye/rivertab) - Split tabbed layout
+- [rivertab](https://github.com/snakedye/river-layouts#rivertab) - Split tabbed layout
+
+- [rivertab](https://github.com/snakedye/river-layouts#riverhive) - Centered master window with slaves on the side
+
