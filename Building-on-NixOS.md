@@ -1,16 +1,15 @@
 Building on NixOS can be a bit different. Here's an example `shell.nix`:
 ```nix
 with import <nixpkgs> {};
-
+let wlroots_12 = (callPackage ./wlroots.nix {}); in
 stdenv.mkDerivation rec {
   name = "river-environment";
 
   buildInputs = with pkgs; [
-    zig
     wayland
     wayland-protocols
-    wlroots
     libxkbcommon
+    wlroots_12
     libudev
     libevdev
     xorg.libX11
@@ -20,3 +19,4 @@ stdenv.mkDerivation rec {
   nativeBuildInputs = with pkgs; [ pkgconfig ];
 }
 ```
+where ``./wlroots.nix`` is [this file](https://github.com/NixOS/nixpkgs/blob/961dc12dd305c3ed1fbe0c660e4dedbc42ebaa81/pkgs/development/libraries/wlroots/default.nix) (make sure it says version 0.12.0)
