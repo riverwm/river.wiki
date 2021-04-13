@@ -1,7 +1,7 @@
 Building on NixOS can be a bit different. Here's an example `shell.nix`:
 ```nix
 with import <nixpkgs> {};
-let wlroots_12 = (callPackage ./wlroots.nix {}); in
+let wlroots_13 = (callPackage ./wlroots.nix {}); in
 stdenv.mkDerivation rec {
   name = "river-environment";
 
@@ -9,14 +9,16 @@ stdenv.mkDerivation rec {
     wayland
     wayland-protocols
     libxkbcommon
-    wlroots_12
+    wlroots_13
     libudev
     libevdev
     xorg.libX11
     pixman
     libGL
   ];
-  nativeBuildInputs = with pkgs; [ pkgconfig ];
+  nativeBuildInputs = with pkgs; [ zig pkgconfig ];
 }
 ```
-where ``./wlroots.nix`` is [this file](https://github.com/NixOS/nixpkgs/blob/961dc12dd305c3ed1fbe0c660e4dedbc42ebaa81/pkgs/development/libraries/wlroots/default.nix) (make sure it says version 0.12.0)
+where ``./wlroots.nix`` is [this file](https://github.com/NixOS/nixpkgs/blob/master/pkgs/development/libraries/wlroots/default.nix) (make sure it says version 0.13.0)
+
+**NOTE**: You would need to follow nixox-unstable channel to build with wlroots 0.13.0
