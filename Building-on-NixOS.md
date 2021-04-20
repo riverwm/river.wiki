@@ -21,4 +21,4 @@ stdenv.mkDerivation rec {
 ```
 where ``./wlroots.nix`` is [this file](https://github.com/NixOS/nixpkgs/blob/master/pkgs/development/libraries/wlroots/default.nix) (make sure it says version 0.13.0)
 
-**NOTE**: You would need to follow nixox-unstable channel to build with wlroots 0.13.0
+**NOTE**: You would need to follow nixos-unstable channel to build with wlroots 0.13.0
