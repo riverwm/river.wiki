@@ -14,6 +14,7 @@ River is a fairly minimal compositor/window manager. As such, most people will w
 ### Notification Daemons
 
 - [mako](https://github.com/emersion/mako) - A lightweight Wayland notification daemon
+- [fnott](https://codeberg.org/dnkl/fnott) - Keyboard driven and lightweight Wayland notification daemon.
 
 ### Wallpaper Tools
 
