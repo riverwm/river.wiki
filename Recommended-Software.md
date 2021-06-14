@@ -10,6 +10,7 @@ River is a fairly minimal compositor/window manager. As such, most people will w
 - [fuzzel](https://codeberg.org/dnkl/fuzzel) - Application launcher similar to rofi's `drun` mode.
 - [bemenu](https://github.com/Cloudef/bemenu) - Dynamic menu library and client program inspired by dmenu.
 - [wofi](https://hg.sr.ht/~scoopta/wofi) - GTK based launcher/menu program.
+- [LavaLauncher](https://git.sr.ht/~leon_plickat/lavalauncher) - A simple dock-like launcher that let's you execute shell commands by clicking on icons.
 
 ### Notification Daemons
 
@@ -29,3 +30,9 @@ River is a fairly minimal compositor/window manager. As such, most people will w
 ### Idle Management
 
 - [swayidle](https://github.com/swaywm/swayidle) - Idle manager from the sway project.
+
+### Other
+
+- [lswt](https://git.sr.ht/~leon_plickat/lswt) - List Wayland toplevels in human readable and machine parseable formats.
+- [wlopm](https://git.sr.ht/~leon_plickat/wlopm) - Query and set output power modes.
+- [river-tag-overlay](https://git.sr.ht/~leon_plickat/river-tag-overlay) - Symbolic tag indicator that pops up on tag focus change.
