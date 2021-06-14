@@ -17,3 +17,7 @@ riverctl map normal Mod4+Shift P set-view-tags ${scratch_tag}
 all_but_scratch_tag=$(( ((1 << 32) - 1) ^ $scratch_tag ))
 riverctl spawn-tagmask ${all_but_scratch_tag}
 ```
+
+Unlike for example Sway, rivers supports non-floating scratchpad windows.
+
+To remove a window from the scratchpad, just send it to one of your normal tags.
