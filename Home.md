@@ -9,15 +9,17 @@ Feel free to contribute!
 You don't. The default river init is a shell script executing `riverctl` a bunch of times to configure river. If you want to change a setting, just run the corresponding `riverctl` command again with the updated value.
 
 ### My windows are not tiled!
-You probably forgot to either run a layout generator or to configure the layout namespace of the output. River does not have any build in layouts and depends entirely on external programs to dynamically arrange views. If no layout generator is active for the current output, river will use simple (but decently powerful) floating window management.
+You probably forgot to either run a layout generator or to configure the layout namespace of the output. River does not have any built-in layouts and depends entirely on external programs to dynamically arrange views. If no layout generator is active for the current output, river will fall back to floating window management. River is perfectly usable in this floating mode, thanks to the `move`, `resize` and `snap` commands.
 
-As an example, this is how to use rivertile, the default layout generator, on the currently focused output:
-```sh
-setsid rivertile &
+To use a layout generator, make sure it is running (they are constantly running daemons, not one-shot programs) and then enable it in river (either per output or as a global default).
+
+As an example, this following snippet will start rivertile, rivers default and bundled layout generator, in the background and then tells river to use it on the currently focused output.
+```
+riverctl spawn rivertile
 riverctl output-layout rivertile
 ```
 
-Of course, you could also just enjoy river as a capable floating compositor, thanks to the `move`, `resize` and `snap` commands.
+**Behold:** The name of the layout is not guaranteed to be equal to the filename of the executable.
 
 ### How do I set a wallpaper?
 River itself does not support displaying image. Instead you will have to use an external program, like for example [swaybg](https://github.com/swaywm/swaybg). You can imagine these wallpaper programs to be like image viewers that just run in the background (using the layer shell).
