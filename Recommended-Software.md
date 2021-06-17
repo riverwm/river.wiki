@@ -1,5 +1,11 @@
 River is a fairly minimal compositor/window manager. As such, most people will want to augment their setup with additional "companion" software. The following is a list of such programs which are known to work well with river.
 
+### Output configuration
+
+- [wlopm](https://git.sr.ht/~leon_plickat/wlopm) - Query and set output power modes.
+- [wlr-randr](https://github.com/emersion/wlr-randr) - Simple output configuration tool.
+- [kanshi](https://github.com/emersion/kanshi) - Powerful output configuration daemon supporting automatically switching between different configuration profiles based on the connected outputs.
+
 ### Status Bars
 
 - [waybar](https://github.com/Alexays/Waybar) - Highly customizable status bar with a builtin `river/tags` module as of `0.9.3`
@@ -34,6 +40,5 @@ River is a fairly minimal compositor/window manager. As such, most people will w
 ### Other
 
 - [lswt](https://git.sr.ht/~leon_plickat/lswt) - List Wayland toplevels in human readable and machine parseable formats.
-- [wlopm](https://git.sr.ht/~leon_plickat/wlopm) - Query and set output power modes.
 - [river-tag-overlay](https://git.sr.ht/~leon_plickat/river-tag-overlay) - Symbolic tag indicator that pops up on tag focus change.
 - [wtype](https://github.com/atx/wtype) - Virtual keyboard client which can be used as a safe way for password managers to export secrets without going through the clipboard.
