@@ -8,7 +8,7 @@ Feel free to contribute!
 ### How do I reload the configuration file?
 You don't. The default river init is a shell script executing `riverctl` a bunch of times to configure river. If you want to change a setting, just run the corresponding `riverctl` command again with the updated value.
 
-## Wait, the configuration is a shell script?
+### Wait, the configuration is a shell script?
 The default one is a shell script, yes. However, since river just tries to run an executable file called `init` on startup (for possible locations of the file see the man page), it can be anything. You could configure river using a python script or a compiled C program, if you wanted to to. Just make sure the file is executable and in the right place.
 
 ### How can I configure outputs?
