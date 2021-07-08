@@ -16,7 +16,7 @@ words, river performs and AND operation on the output tags and window tags and
 checks if the result is greater than zero).
 
 This system was chosen because it allows both windows and outputs to have
-multiple active tags simultaniously, which is what makes tags vastly more
+multiple active tags simultaneously, which is what makes tags vastly more
 powerful than the workspaces of other compositors.
 
 ```
@@ -28,7 +28,7 @@ Example:
     Window: 000000111 <- multiple matching tags, will be displayed
 ```
 
-River allows you to either *set* or *toggle* the tags of windowss and outputs.
+River allows you to either *set* or *toggle* the tags of windows and outputs.
 
 Setting tags is straight forward: You just provide the information "on or off" for every tag, encoded as a 32-bit unsigned integer. River will then just overwrite the tags of the window or output.
 
