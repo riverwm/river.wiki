@@ -5,6 +5,16 @@ Here you will find information, guides, tips and tricks that do not fit into the
 Feel free to contribute!
 
 ## FAQ
+
+- [How do I reload the configuration file?](#how-do-i-reload-the-configuration-file-)
+- [Wait, the configuration is a shell script?](#wait--the-configuration-is-a-shell-script-)
+- [How can I configure outputs?](#how-can-i-configure-outputs-)
+- [My windows are not tiled!](#my-windows-are-not-tiled-)
+- [How do I set a wallpaper?](#how-do-i-set-a-wallpaper-)
+- [River does not appear in my display managers session selector!](#river-does-not-appear-in-my-display-managers-session-selector-)
+- [How do I disable GTK decorations (e.g. title bar)?](#how-do-i-disable-gtk-decorations--eg-title-bar--)
+- [What are the minimum hardware requirements for running river?](#what-are-the-minimum-hardware-requirements-for-running-river-)
+
 ### How do I reload the configuration file?
 You don't. The default river init is a shell script executing `riverctl` a bunch of times to configure river. If you want to change a setting, just run the corresponding `riverctl` command again with the updated value.
 
