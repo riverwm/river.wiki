@@ -12,7 +12,7 @@ be **on** or **off** (it comes at no surprise then, that tags are stored as
 To determine which windows should be currently displayed on an output, river
 loops through all windows and checks if any of its active tags match an active
 tag of the output. If there is a match, the window will be displayed (in other
-words, river performs and AND operation on the output tags and window tags and
+words, river performs an AND operation on the output tags and window tags and
 checks if the result is greater than zero).
 
 This system was chosen because it allows both windows and outputs to have
