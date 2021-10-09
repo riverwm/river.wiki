@@ -39,6 +39,7 @@ River is a fairly minimal compositor/window manager. As such, most people will w
 
 ### Other
 
+- [eww](https://github.com/elkowar/eww) - ElKowar's Wacky Widgets (status bars/desktop widgets)
 - [lswt](https://git.sr.ht/~leon_plickat/lswt) - List Wayland toplevels in human readable and machine parseable formats.
 - [river-tag-overlay](https://git.sr.ht/~leon_plickat/river-tag-overlay) - Symbolic tag indicator that pops up on tag focus change.
 - [wtype](https://github.com/atx/wtype) - Virtual keyboard client which can be used as a safe way for password managers to export secrets without going through the clipboard.
