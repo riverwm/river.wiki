@@ -3,7 +3,7 @@ River is a fairly minimal compositor/window manager. As such, most people will w
 ### Output configuration
 
 - [wlopm](https://git.sr.ht/~leon_plickat/wlopm) - Query and set output power modes.
-- [wlr-randr](https://github.com/emersion/wlr-randr) - Simple output configuration tool.
+- [wlr-randr](https://sr.ht/~emersion/wlr-randr/) - Simple output configuration tool.
 - [kanshi](https://github.com/emersion/kanshi) - Powerful output configuration daemon supporting automatically switching between different configuration profiles based on the connected outputs.
 
 ### Status Bars
