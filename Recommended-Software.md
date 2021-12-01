@@ -17,12 +17,13 @@ River is a fairly minimal compositor/window manager. As such, most people will w
 - [bemenu](https://github.com/Cloudef/bemenu) - Dynamic menu library and client program inspired by dmenu.
 - [wofi](https://hg.sr.ht/~scoopta/wofi) - GTK based launcher/menu program.
 - [LavaLauncher](https://git.sr.ht/~leon_plickat/lavalauncher) - A simple dock-like launcher that let's you execute shell commands by clicking on icons.
+- [nwg-drawer](https://github.com/nwg-piotr/nwg-drawer) - A standalone GNOME-like application drawer.
 
 ### Notification Daemons
 
-- [mako](https://github.com/emersion/mako) - A lightweight Wayland notification daemon
+- [mako](https://github.com/emersion/mako) - A lightweight Wayland notification daemon.
 - [fnott](https://codeberg.org/dnkl/fnott) - Keyboard driven and lightweight Wayland notification daemon.
-- [dunst](https://github.com/dunst-project/dunst) - A highly customizable X and Wayland notification daemon
+- [dunst](https://github.com/dunst-project/dunst) - A highly customizable X and Wayland notification daemon.
 
 ### Wallpaper Tools
 
@@ -31,7 +32,7 @@ River is a fairly minimal compositor/window manager. As such, most people will w
 
 ### Screen Lockers
 
-- [waylock](https://github.com/ifreund/waylock) - Minimal screen locker inspired by [slock](https://tools.suckless.org/slock/)
+- [waylock](https://github.com/ifreund/waylock) - Minimal screen locker inspired by [slock](https://tools.suckless.org/slock/).
 - [swaylock](https://github.com/swaywm/swaylock) - i3lock clone for wayland from the sway project.
 
 ### Idle Management
