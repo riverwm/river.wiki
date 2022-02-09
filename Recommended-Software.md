@@ -48,4 +48,4 @@ River is a fairly minimal compositor/window manager. As such, most people will w
 - [wtype](https://github.com/atx/wtype) - Virtual keyboard client which can be used as a safe way for password managers to export secrets without going through the clipboard.
 - [ristate](https://gitlab.com/snakedye/ristate) - Retrieves status information from river and lists it in a json format.
 - [riverwm-utils](https://github.com/NickHastings/riverwm-utils) - Cycle through tags.
-- [swhkd](https://github.com/waycrate/swhkd)
+- [swhkd](https://github.com/waycrate/swhkd) - sxhkd clone for Wayland (works on TYY and X11 too) 
