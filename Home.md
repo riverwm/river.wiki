@@ -55,6 +55,10 @@ Type=Application
 
 However note that not every display manager supports Wayland sessions.
 
+### River wont run on my Raspberry Pi!
+
+Try adding `dtoverlay=vc4-kms-v3d` in `/boot/config.txt`.
+
 ### How do I disable GTK decorations (e.g. title bar)?
 River by default disables CSD _(Client-side decoration)_ but GTK use an obsolete protocol.
 See [#24](https://github.com/ifreund/river/issues/24) for more information.
