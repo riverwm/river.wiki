@@ -41,21 +41,11 @@ riverctl output-layout rivertile
 River itself does not support displaying image. Instead you will have to use an external program, like for example [swaybg](https://github.com/swaywm/swaybg). You can imagine these wallpaper programs to be like image viewers that just run in the background (using the layer shell).
 
 ### River does not appear in my display managers session selector!
-River does not ship with a session file because display managers are not officially supported.
+River ships with a session file, but by default does not install it because display managers are not officially supported.
 
-You can however easily create your own river session file. Just create a file called `river.desktop` in `/usr/share/wayland-sessions/` with the following content:
+If you wish to install it, copy [`river.desktop`](../../blob/master/contrib/river.desktop) (from the `river/contrib` directory) to `/usr/share/wayland-sessions/`. However, note that not every display manager supports Wayland sessions.
 
-```
-[Desktop Entry]
-Name=River
-Comment=A dynamic tiling Wayland compositor
-Exec=river
-Type=Application
-```
-
-However note that not every display manager supports Wayland sessions.
-
-### River wont run on my Raspberry Pi!
+### River won't run on my Raspberry Pi!
 
 Try adding `dtoverlay=vc4-kms-v3d` in `/boot/config.txt`.
 
@@ -63,7 +53,7 @@ Try adding `dtoverlay=vc4-kms-v3d` in `/boot/config.txt`.
 River by default disables CSD _(Client-side decoration)_ but GTK use an obsolete protocol.
 See [#24](https://github.com/ifreund/river/issues/24) for more information.
 
-In the meantime for Firefox you can do this: Right click on toolbar and click on `"Customize Toolbar..."`. In the bottom, uncheck `"Title Bar"`.
+In the meantime, for Firefox you can do this: Right click on toolbar and click on `"Customize Toolbar..."`. In the bottom, uncheck `"Title Bar"`.
 
 ### What are the minimum hardware requirements for running river?
 River runs well on a ThinkPad X200 from 2008. Any newer hardware should be perfectly fine, as long as you don't use proprietary graphics drivers.
