@@ -21,6 +21,8 @@ You don't. The default river init is a shell script executing `riverctl` a bunch
 ### Wait, the configuration is a shell script?
 The default one is a shell script, yes. However, since river just tries to run an executable file called `init` on startup (for possible locations of the file see the man page), it can be anything. You could configure river using a python script or a compiled C program if you wanted to, just make sure the file is executable and in the right place.
 
+- [Example configuration in Lua5.4](https://gist.github.com/FollieHiyuki/f598db7c548f3397e2a68e4340ac9fdc)
+
 ### How can I configure outputs?
 River implements the `wlr-output-management-unstable-v1` protocol extension to allow external programs to configure its output. To keep river simple, this is the only way to configure outputs. See the [Recommended Software](https://github.com/ifreund/river/wiki/Recommended-Software) section of this wiki to find out which output configuration programs we recommend.
 
