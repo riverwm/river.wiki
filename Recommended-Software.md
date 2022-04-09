@@ -53,3 +53,4 @@ River is a fairly minimal compositor/window manager. As such, most people will w
 - [riverwm-utils](https://github.com/NickHastings/riverwm-utils) - Cycle through tags.
 - [swhkd](https://github.com/waycrate/swhkd) - sxhkd clone for Wayland (works on TYY and X11 too)
 - [wayshot](https://github.com/waycrate/wayshot) - A screenshot tool for wlroots based compositors which implements zwlr-screencopy-v1. basically a grim clone written in rust
+- [wob](https://github.com/francma/wob) - A lightweight overlay bar for volume, backlight, etc.
