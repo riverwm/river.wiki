@@ -13,6 +13,7 @@ River is a fairly minimal compositor/window manager. As such, most people will w
 - [yambar](https://codeberg.org/dnkl/yambar) - Modular and lightweight status bar with support for river as of `1.5.0`.
 - [levee](https://sr.ht/~andreafeletto/levee) - Statusbar for the river wayland compositor.
 - [i3bar-river](https://github.com/MaxVerevkin/i3bar-river) - A port of `i3bar` for river.
+- [zelbar](https://sr.ht/~novakane/zelbar/) - Compositor agnostic, status bar reading input from STDIN
 
 ### Program Launchers
 
