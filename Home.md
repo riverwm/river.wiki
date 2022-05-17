@@ -57,5 +57,7 @@ See [#24](https://github.com/ifreund/river/issues/24) for more information.
 
 In the meantime, for Firefox you can do this: Right click on toolbar and click on `"Customize Toolbar..."`. In the bottom, uncheck `"Title Bar"`.
 
+It is also possible to remove GTK window buttons with `gsettings set org.gnome.desktop.wm.preferences button-layout ""`
+
 ### What are the minimum hardware requirements for running river?
 River runs well on a ThinkPad X200 from 2008. Any newer hardware should be perfectly fine, as long as you don't use proprietary graphics drivers.
