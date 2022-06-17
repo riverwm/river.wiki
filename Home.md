@@ -14,6 +14,7 @@ Feel free to contribute!
 - [River does not appear in my display managers session selector!](#river-does-not-appear-in-my-display-managers-session-selector)
 - [How do I disable GTK decorations (e.g. title bar)?](#how-do-i-disable-gtk-decorations-eg-title-bar)
 - [What are the minimum hardware requirements for running river?](#what-are-the-minimum-hardware-requirements-for-running-river)
+- [Where can I get more help?](#where-can-i-get-more-help)
 
 ### How do I reload the configuration file?
 You don't. The default river init is a shell script executing `riverctl` a bunch of times to configure river. If you want to change a setting, just run the corresponding `riverctl` command again with the updated value.
@@ -62,3 +63,7 @@ It is also possible to remove GTK window buttons with `gsettings set org.gnome.d
 
 ### What are the minimum hardware requirements for running river?
 River runs well on a ThinkPad X200 from 2008. Any newer hardware should be perfectly fine, as long as you don't use proprietary graphics drivers.
+
+### Where can I get more help?
+Probably the best place to get help is the [#river](https://web.libera.chat/?channels=#river) channel on irc.libera.chat.
+Before actually asking, you may be able to save yourself some time by searching the [archives](https://libera.irclog.whitequark.org/river/) to see if your question has already been answered. Use the "Enter keywords" box and click "Search".
