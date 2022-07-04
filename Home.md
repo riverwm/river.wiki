@@ -47,7 +47,7 @@ River itself does not support displaying image. Instead you will have to use an 
 ### River does not appear in my display managers session selector!
 River ships with a session file, but by default does not install it because display managers are not officially supported.
 
-If you wish to install it, copy [`river.desktop`](../../blob/master/contrib/river.desktop) (from the `river/contrib` directory) to `/usr/share/wayland-sessions/`. However, note that not every display manager supports Wayland sessions.
+If you wish to install it, copy [`river.desktop`](https://github.com/riverwm/river/blob/master/contrib/river.desktop) (from the `river/contrib` directory) to `/usr/share/wayland-sessions/`. However, note that not every display manager supports Wayland sessions.
 
 ### River won't run on my Raspberry Pi!
 
