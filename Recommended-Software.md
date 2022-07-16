@@ -26,6 +26,7 @@ River is a fairly minimal compositor/window manager. As such, most people will w
 ### Notification Daemons
 
 - [mako](https://github.com/emersion/mako) - A lightweight Wayland notification daemon.
+- [salut](https://gitlab.com/snakedye/salut) - An animated mouse centric notification daemon.
 - [fnott](https://codeberg.org/dnkl/fnott) - Keyboard driven and lightweight Wayland notification daemon.
 - [dunst](https://github.com/dunst-project/dunst) - A highly customizable X and Wayland notification daemon.
 - [wired](https://github.com/Toqozz/wired-notify) - Lightweight notification daemon with highly customizable layout blocks.
