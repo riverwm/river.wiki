@@ -24,6 +24,7 @@ The default one is a shell script, yes. However, since river just tries to run a
 
 - [Example configuration in posix shell](https://github.com/riverwm/river/blob/master/example/init)
 - [Example configuration in Lua5.4](https://gist.github.com/FollieHiyuki/f598db7c548f3397e2a68e4340ac9fdc)
+- [Example configuration in Perl 5.36](https://gist.github.com/wreedb/b45c0afa8b877b520025cd5764c124fd)
 
 ### How can I configure outputs?
 River implements the `wlr-output-management-unstable-v1` protocol extension to allow external programs to configure its output. To keep river simple, this is the only way to configure outputs. See the [Recommended Software](https://github.com/ifreund/river/wiki/Recommended-Software) section of this wiki to find out which output configuration programs we recommend.
