@@ -71,7 +71,7 @@ in your `init` will not work). If you want to use multiple keyboard layouts, you
 can write them all into the env var, comma separated:
 
 ```
-export XKB_DEFAULT_LAYOU="de,en"
+export XKB_DEFAULT_LAYOUT="de,en"
 ```
 
 To switch between all configured layouts, you can set up a keybind via an XKB
