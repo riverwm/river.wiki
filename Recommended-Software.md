@@ -9,7 +9,7 @@ River is a fairly minimal compositor/window manager. As such, most people will w
 
 ### Status Bars
 
-- [waybar](https://github.com/Alexays/Waybar) - Highly customizable status bar with a builtin `river/tags`, `river/window` (since `0.9.13`), and `river/mode` (expected in `0.9.14`) modules.
+- [waybar](https://github.com/Alexays/Waybar) - Highly customizable status bar with a builtin `river/tags`, `river/window` (since `0.9.13`), and `river/mode` (since `0.9.14`) modules.
 - [yambar](https://codeberg.org/dnkl/yambar) - Modular and lightweight status bar with support for river as of `1.5.0`.
 - [levee](https://sr.ht/~andreafeletto/levee) - Statusbar for the river wayland compositor.
 - [i3bar-river](https://github.com/MaxVerevkin/i3bar-river) - A port of `i3bar` for river.
