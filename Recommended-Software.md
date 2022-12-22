@@ -53,7 +53,7 @@ River is a fairly minimal compositor/window manager. As such, most people will w
 - [river-tag-overlay](https://git.sr.ht/~leon_plickat/river-tag-overlay) - Symbolic tag indicator that pops up on tag focus change.
 - [wtype](https://github.com/atx/wtype) - Virtual keyboard client which can be used as a safe way for password managers to export secrets without going through the clipboard.
 - [ristate](https://gitlab.com/snakedye/ristate) - Retrieves status information from river and lists it in a json format.
-- [riverwm-utils](https://github.com/NickHastings/riverwm-utils) - Cycle through tags.
+- [riverwm-utils](https://github.com/NickHastings/riverwm-utils) - Cycle through tags: a.k.a. next/previous tags.
 - [swhkd](https://github.com/waycrate/swhkd) - sxhkd clone for Wayland (works on TTY and X11 too)
 - [wayshot](https://github.com/waycrate/wayshot) - A screenshot tool for wlroots based compositors which implements zwlr-screencopy-v1. basically a grim clone written in rust
 - [wob](https://github.com/francma/wob) - A lightweight overlay bar for volume, backlight, etc.
