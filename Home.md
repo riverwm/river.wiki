@@ -13,7 +13,6 @@ Feel free to contribute!
 - [How do I set a wallpaper?](#how-do-i-set-a-wallpaper)
 - [River does not appear in my display managers session selector!](#river-does-not-appear-in-my-display-managers-session-selector)
 - [How do I disable GTK decorations (e.g. title bar)?](#how-do-i-disable-gtk-decorations-eg-title-bar)
-- [How do I use multiple keyboard layouts?](#how-do-i-use-multiple-keyboard-layouts)
 - [What are the minimum hardware requirements for running river?](#what-are-the-minimum-hardware-requirements-for-running-river)
 - [Where can I get more help?](#where-can-i-get-more-help)
 
@@ -63,29 +62,6 @@ See [#24](https://github.com/ifreund/river/issues/24) for more information.
 In the meantime, for Firefox you can do this: Right click on toolbar and click on `"Customize Toolbar..."`. In the bottom, uncheck `"Title Bar"`.
 
 It is also possible to remove GTK window buttons with `gsettings set org.gnome.desktop.wm.preferences button-layout ""`
-
-### How do I use multiple keyboard layouts?
-
-As you already know from `river(1)`, the keyboard layout is configured by
-setting the `XKB_DEFAULT_LAYOUT` env var **before** starting river (setting it
-in your `init` will not work). If you want to use multiple keyboard layouts, you
-can write them all into the env var, comma separated:
-
-```
-export XKB_DEFAULT_LAYOUT="de,en"
-```
-
-To switch between all configured layouts, you can set up a keybind via an XKB
-option. For example like this:
-
-```
-export XKB_DEFAULT_OPTIONS="grp:ctrl_shift_toggle"
-```
-
-Note that you can unfortunately not use any arbitrary key combination for this
-bind, only a select list of predefined options. See `xkeyboard-config(7)` for
-all available options.
-
 
 ### What are the minimum hardware requirements for running river?
 River runs well on a ThinkPad X200 from 2008. Any newer hardware should be perfectly fine, as long as you don't use proprietary graphics drivers.
