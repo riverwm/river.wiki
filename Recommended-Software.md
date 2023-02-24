@@ -35,7 +35,7 @@ River is a fairly minimal compositor/window manager. As such, most people will w
 
 - [swaybg](https://github.com/swaywm/swaybg) - Simple wallpaper tool from the sway project
 - [wbg](https://codeberg.org/dnkl/wbg) - Super simple wallpaper application for Wayland compositors implementing the layer-shell protocol
-- [oguri](https://github.com/vilhalmer/oguri) - Animated wallpaper daemon
+- [swww](https://github.com/Horus645/swww) - Animated wallpaper daemon
 
 ### Screen Lockers
 
