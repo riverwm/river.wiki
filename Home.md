@@ -56,12 +56,40 @@ If you wish to install it, copy [`river.desktop`](https://github.com/riverwm/riv
 Try adding `dtoverlay=vc4-kms-v3d` in `/boot/config.txt`.
 
 ### How do I disable GTK decorations (e.g. title bar)?
-River by default disables CSD _(Client-side decoration)_ but GTK use an obsolete protocol.
+
+GTK unfortunately does not support the standard xdg-decoration protocol but rather the obsolete KDE server-decoration protocol.
 See [#24](https://github.com/ifreund/river/issues/24) for more information.
 
 In the meantime, for Firefox you can do this: Right click on toolbar and click on `"Customize Toolbar..."`. In the bottom, uncheck `"Title Bar"`.
 
 It is also possible to remove GTK window buttons with `gsettings set org.gnome.desktop.wm.preferences button-layout ""`
+
+One may also apply this 1 line patch to gtk3:
+```diff
+diff --git a/gtk/gtkwindow.c b/gtk/gtkwindow.c
+index 8df1c8e861..d102017942 100644
+--- a/gtk/gtkwindow.c
++++ b/gtk/gtkwindow.c
+@@ -6121,8 +6121,7 @@ gtk_window_should_use_csd (GtkWindow *window)
+ #ifdef GDK_WINDOWING_WAYLAND
+   if (GDK_IS_WAYLAND_DISPLAY (gtk_widget_get_display (GTK_WIDGET (window))))
+     {
+-      GdkDisplay *gdk_display = gtk_widget_get_display (GTK_WIDGET (window));
+-      return !gdk_wayland_display_prefers_ssd (gdk_display);
++      return FALSE;
+     }
+ #endif
+```
+
+Yet another option approach is to use the following css snippet in `~/.config/gtk-3.0/gtk.css`:
+```css
+.titlebar, .css, headerbar{
+  background-image:none;
+  background-color:transparent;
+  margin-top:-100px;
+  margin-bottom:50px;
+}
+```
 
 ### What are the minimum hardware requirements for running river?
 River runs well on a ThinkPad X200 from 2008. Any newer hardware should be perfectly fine, as long as you don't use proprietary graphics drivers.
