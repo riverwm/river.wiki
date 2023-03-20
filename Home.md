@@ -30,6 +30,9 @@ The default one is a shell script, yes. However, since river just tries to run a
 ### How can I configure outputs?
 River implements the `wlr-output-management-unstable-v1` protocol extension to allow external programs to configure its output. To keep river simple, this is the only way to configure outputs. See the [Recommended Software](https://github.com/ifreund/river/wiki/Recommended-Software) section of this wiki to find out which output configuration programs we recommend.
 
+Should you run into issues (especially with USB-C/DisplayPort monitors) failing to change resolution or frequency try setting
+`export WLR_DRM_NO_MODIFIERS=1`. See [this issue](https://gitlab.freedesktop.org/wlroots/wlroots/-/issues/3474) for details.
+
 ### My windows are not tiled!
 You probably forgot to either run a layout generator or to configure the layout namespace of the output. River does not have any built-in layouts and depends entirely on external programs to dynamically arrange views. If no layout generator is active for the current output, river will fall back to floating window management. River is perfectly usable in this floating mode, thanks to the `move`, `resize` and `snap` commands.
 
