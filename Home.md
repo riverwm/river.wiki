@@ -84,16 +84,6 @@ index 8df1c8e861..d102017942 100644
  #endif
 ```
 
-Yet another option approach is to use the following css snippet in `~/.config/gtk-3.0/gtk.css`:
-```css
-.titlebar, .css, headerbar{
-  background-image:none;
-  background-color:transparent;
-  margin-top:-100px;
-  margin-bottom:50px;
-}
-```
-
 ### What are the minimum hardware requirements for running river?
 River runs well on a ThinkPad X200 from 2008. Any newer hardware should be perfectly fine, as long as you don't use proprietary graphics drivers.
 
