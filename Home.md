@@ -67,6 +67,18 @@ In the meantime, for Firefox you can do this: Right click on toolbar and click o
 
 It is also possible to remove GTK window buttons with `gsettings set org.gnome.desktop.wm.preferences button-layout ""`
 
+GTK decorations can also be customized by creating or modifying the `gtk.css` file in the `~/.config/gtk-3.0/` directory to hide the title bar:
+
+```css
+/** hiding title bar **/
+.titlebar, .css, headerbar {
+  background-image: none;
+  background-color: transparent;
+  margin-top: -100px;
+  margin-bottom: 50px;
+}
+```
+
 One may also apply this 1 line patch to gtk3:
 ```diff
 diff --git a/gtk/gtkwindow.c b/gtk/gtkwindow.c
