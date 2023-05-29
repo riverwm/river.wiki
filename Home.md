@@ -67,18 +67,6 @@ In the meantime, for Firefox you can do this: Right click on toolbar and click o
 
 It is also possible to remove GTK window buttons with `gsettings set org.gnome.desktop.wm.preferences button-layout ""`
 
-GTK decorations can also be customized by creating or modifying the `gtk.css` file in the `~/.config/gtk-3.0/` directory to hide the title bar:
-
-```css
-/** hiding title bar **/
-.titlebar, .css, headerbar {
-  background-image: none;
-  background-color: transparent;
-  margin-top: -100px;
-  margin-bottom: 50px;
-}
-```
-
 One may also apply this 1 line patch to gtk3:
 ```diff
 diff --git a/gtk/gtkwindow.c b/gtk/gtkwindow.c
@@ -94,6 +82,18 @@ index 8df1c8e861..d102017942 100644
 +      return FALSE;
      }
  #endif
+```
+
+GTK decorations can also be customized by creating or modifying the `gtk.css` file in the `~/.config/gtk-3.0/` directory to hide the title bar. This is however known to cause bugs (see [this issue](https://github.com/riverwm/river/issues/814)) and is only mentioned here to document that it is buggy so that anyone choosing to use it is aware:
+
+```css
+/** hiding title bar **/
+.titlebar, .css, headerbar {
+  background-image: none;
+  background-color: transparent;
+  margin-top: -100px;
+  margin-bottom: 50px;
+}
 ```
 
 ### What are the minimum hardware requirements for running river?
