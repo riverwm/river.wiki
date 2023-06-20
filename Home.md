@@ -13,6 +13,7 @@ Feel free to contribute!
 - [How do I set a wallpaper?](#how-do-i-set-a-wallpaper)
 - [River does not appear in my display managers session selector!](#river-does-not-appear-in-my-display-managers-session-selector)
 - [How do I disable GTK decorations (e.g. title bar)?](#how-do-i-disable-gtk-decorations-eg-title-bar)
+- [Some windows don't have borders?](#some-windows-dont-have-borders)
 - [What are the minimum hardware requirements for running river?](#what-are-the-minimum-hardware-requirements-for-running-river)
 - [Where can I get more help?](#where-can-i-get-more-help)
 
@@ -95,6 +96,10 @@ GTK decorations can also be customized by creating or modifying the `gtk.css` fi
   margin-bottom: 50px;
 }
 ```
+
+### Some windows don't have borders?
+You need to use Server Side Decorations(SSD), for example using `riverctl rule add ssd -app-id <app-id>`. See the `Rules` section of `riverctl(1)` man page to learn more about how `rule add` works.
+You can get the `app-id` of an application using a client like [lswt](https://git.sr.ht/~leon_plickat/lswt).
 
 ### What are the minimum hardware requirements for running river?
 River runs well on a ThinkPad X200 from 2008. Any newer hardware should be perfectly fine, as long as you don't use proprietary graphics drivers.
