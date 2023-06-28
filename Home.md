@@ -39,7 +39,7 @@ You probably forgot to either run a layout generator or to configure the layout 
 
 To use a layout generator, make sure it is running (they are constantly running daemons, not one-shot programs) and then enable it in river (either per output or as a global default).
 
-As an example, this following snippet will start rivertile, rivers default and bundled layout generator, in the background and then tells river to use it on the currently focused output.
+As an example, this following snippet will start rivertile, river's default and bundled layout generator, in the background and then tells river to use it on the currently focused output.
 ```
 riverctl spawn rivertile
 riverctl output-layout rivertile
