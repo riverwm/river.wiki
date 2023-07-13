@@ -26,6 +26,7 @@ The default one is a shell script, yes. However, since river just tries to run a
 - [Example configuration in posix shell](https://github.com/riverwm/river/blob/master/example/init)
 - [Example configuration in Lua5.4](https://gist.github.com/FollieHiyuki/f598db7c548f3397e2a68e4340ac9fdc)
 - [Example configuration in Perl 5.36](https://gist.github.com/wreedb/b45c0afa8b877b520025cd5764c124fd)
+- [Example configuration in TypeScript](https://github.com/owl-from-hogvarts/river-wm-js/blob/master/src/example.ts) using [`river-wm-js`](https://www.npmjs.com/package/river-wm-js)
 - [Example configuration in python using pywayland](https://gist.github.com/NickHastings/b34b4482515c8190e4cc9578df5f8928)
 
 ### How can I configure outputs?
