@@ -86,15 +86,23 @@ index 8df1c8e861..d102017942 100644
  #endif
 ```
 
-GTK decorations can also be customized by creating or modifying the `gtk.css` file in the `~/.config/gtk-3.0/` directory to hide the title bar. This is however known to cause bugs (see [this issue](https://github.com/riverwm/river/issues/814)) and is only mentioned here to document that it is buggy so that anyone choosing to use it is aware:
-
+GTK decorations can also be customized by creating or modifying the `gtk.css` file in the `~/.config/gtk-3.0/` directory to hide the title bar:
 ```css
-/** hiding title bar **/
-.titlebar, .css, headerbar {
-  background-image: none;
-  background-color: transparent;
-  margin-top: -100px;
-  margin-bottom: 50px;
+/* No (default) titlebar on wayland */
+headerbar.titlebar.default-decoration {
+  background: transparent;
+  padding: 0;
+  margin: 0 0 -17px 0;
+  border: 0;
+  min-height: 0;
+  font-size: 0;
+  box-shadow: none;
+}
+
+/* rm -rf window shadows */
+window.csd,             /* gtk4? */
+window.csd decoration { /* gtk3 */
+  box-shadow: none;
 }
 ```
 
