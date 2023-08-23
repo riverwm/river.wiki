@@ -1,5 +1,6 @@
 This is a list of layout generators made by the community that can be used with river. If you know of any not yet listed here, feel free to add them!
 
+- [owm](https://github.com/justinlovinger/owm) - An experimental layout generator using mathematical optimization to invent layouts on-the-fly
 - [kile](https://gitlab.com/snakedye/kile) - Define layouts using a powerful lisp-like syntax
 - [stacktile](https://git.sr.ht/~leon_plickat/stacktile) - Divides the window list into sublayouts which are themselves arranged in a metalayout
 - [rivercarro](https://git.sr.ht/~novakane/rivercarro) - Fork of rivertile adding monocle layout and smart gaps
