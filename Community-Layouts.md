@@ -5,4 +5,5 @@ This is a list of layout generators made by the community that can be used with 
 - [stacktile](https://git.sr.ht/~leon_plickat/stacktile) - Divides the window list into sublayouts which are themselves arranged in a metalayout
 - [rivercarro](https://git.sr.ht/~novakane/rivercarro) - Fork of rivertile adding monocle layout and smart gaps
 - [river-luatile](https://github.com/MaxVerevkin/river-luatile) - Write custom layouts in Lua
+- [river-bsp-layout](https://github.com/areif-dev/river-bsp-layout) - Binary space partitioned layout to tile windows in a grid
 - [rivercarro-wrapper](https://github.com/alex-courtis/arch/blob/0510d1c803850b0bfdb6a3321a05ad4ca903ea63/bin/rivercarro-wrapper) - hacky zsh script to add pertag and smartborders functionality to rivercarro
