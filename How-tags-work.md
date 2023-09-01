@@ -1,6 +1,6 @@
 # How tags work
 
-## Exlpanation
+## Explanation
 
 River uses tags to order and group windows on an output. Superficially tags
 appear similar to workspaces of other desktops, like Sway, but they are
