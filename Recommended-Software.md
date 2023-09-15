@@ -61,3 +61,4 @@ River is a fairly minimal compositor/window manager. As such, most people will w
 - [wf-recorder](https://github.com/ammen99/wf-recorder) - utility program for screen recording of wlroots-based compositors.
 - [wl-color-picker](https://github.com/jgmdev/wl-color-picker) A script that provides a working color picker for wayland and wlroots by leveraging [grim](https://github.com/emersion/grim) and [slurp](https://github.com/emersion/slurp).
 - [river-shifttags](https://gitlab.com/akumar-xyz/river-shifttags) - Tool for shifting focused-tags left or right.
+- [flow](https://github.com/stefur/flow) - Small utility with a few extra control features for river.
