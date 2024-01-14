@@ -41,7 +41,7 @@ River is a fairly minimal compositor/window manager. As such, most people will w
 
 ### Screen Lockers
 
-- [waylock](https://github.com/ifreund/waylock) -  A small screenlocker for Wayland compositors.
+- [waylock](https://codeberg.org/ifreund/waylock) -  A small screenlocker for Wayland compositors.
 - [swaylock](https://github.com/swaywm/swaylock) - i3lock clone for wayland from the sway project.
 
 ### Idle Management
