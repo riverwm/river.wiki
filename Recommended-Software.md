@@ -23,6 +23,7 @@ River is a fairly minimal compositor/window manager. As such, most people will w
 - [wofi](https://hg.sr.ht/~scoopta/wofi) - GTK based launcher/menu program.
 - [LavaLauncher](https://git.sr.ht/~leon_plickat/lavalauncher) - A simple dock-like launcher that let's you execute shell commands by clicking on icons.
 - [nwg-drawer](https://github.com/nwg-piotr/nwg-drawer) - A standalone GNOME-like application drawer.
+- [tofi](https://github.com/philj56/tofi) - Tiny dynamic menu for Wayland
 
 ### Notification Daemons
 
