@@ -11,7 +11,7 @@ separate groups of windows you switch between. Each workspace holding a
 separate set of windows, with each window belonging to exactly one workspace.
 
 This is not how tags work on river. Being strictly pedantic, tags are not
-groups of windows. Being even more pedantic, There is no tag 1, tag 2, etc.,
+groups of windows. Being even more pedantic, there is no tag 1, tag 2, etc.,
 instead tags are merely properties of outputs and windows that control which
 windows are visible at any given time. Outputs on river however have distinct
 sets of windows and each window belongs to exactly one output.
