@@ -107,7 +107,7 @@ window.csd decoration { /* gtk3 */
 ```
 
 ### Some windows don't have borders?
-You need to use Server Side Decorations(SSD), for example using `riverctl rule add ssd -app-id <app-id>`. See the `Rules` section of `riverctl(1)` man page to learn more about how `rule add` works.
+You need to use Server Side Decorations(SSD), for example using `riverctl csd-filter-remove app-id <app-id>` or `riverctl csd-filter-remove title <title>`.
 You can get the `app-id` of an application using a client like [lswt](https://git.sr.ht/~leon_plickat/lswt).
 
 ### What are the minimum hardware requirements for running river?
