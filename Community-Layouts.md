@@ -8,5 +8,5 @@ This is a list of layout generators made by the community that can be used with 
 - [river-luatile](https://github.com/MaxVerevkin/river-luatile) - Write custom layouts in Lua
 - [river-bsp-layout](https://github.com/areif-dev/river-bsp-layout) - Binary space partitioned layout to tile windows in a grid
 - [river-dwindle](https://gitlab.com/thom-cameron/river-dwindle) - A layout generator that behaves similarly to the 'spiral' layouts available in other window managers
-- [filtile](https://github.com/pkulak/filtile) - Like Rivertile, but with configuration per tag and monocle layout.
+- [filtile](https://github.com/pkulak/filtile) - Like Rivertile, but with configuration per tag, monocle layout and smart gaps.
 - [wideriver](https://github.com/alex-courtis/wideriver) - Per-tag state, wide/left/right stacking, monocle with alternate borders, dwindling/diminishing/even stacks
